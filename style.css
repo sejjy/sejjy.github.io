@@ -12,8 +12,8 @@ body {
 
 div {
 	display: flex;
-	gap: 20px;
 	align-items: center;
+	gap: 20px;
 }
 
 input {
@@ -38,30 +38,30 @@ code {
 	transition: color 0.2s;
 }
 
-body:has(input:active) code,
-body:has(a[href="#sejjy"]:active) code {
-	color: #ff7b72;
-}
-
 a {
 	color: #e6edf3;
+	cursor: pointer;
 	text-decoration: underline;
 	text-decoration-thickness: 2px;
 	text-decoration-color: #3fb950;
 	transition: all 0.2s;
-	cursor: pointer;
 }
 
 a:hover {
 	text-decoration-color: #e6edf3;
 }
 
+a:active,
 body:has(input:active) a,
 section:has(a[href="#interests"]:active) a,
-section:has(a[href="#contact"]:active) a,
-a:active {
+section:has(a[href="#contact"]:active) a {
 	padding-left: 2px;
 	text-decoration-color: #ff7b72;
+}
+
+body:has(input:active) code,
+body:has(a[href="#sejjy"]:active) code {
+	color: #ff7b72;
 }
 
 h1,
@@ -81,8 +81,8 @@ table {
 
 th {
 	padding-right: 40px;
-	text-align: left;
 	font-weight: 500;
+	text-align: left;
 }
 
 td {
@@ -96,10 +96,8 @@ em {
 	font-size: 16px;
 }
 
-footer {
-	display: flex;
+footer div {
 	justify-content: space-between;
-	align-items: center;
 	margin-top: 50px;
 	font-size: 14px;
 }
@@ -110,5 +108,13 @@ footer p {
 }
 
 footer a {
+	display: flex;
+	align-items: center;
+	gap: 5px;
 	color: #b1bac4;
+}
+
+footer img {
+	width: 16px;
+	height: 16px;
 }
