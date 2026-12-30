@@ -34,6 +34,7 @@ input:active {
 }
 
 code {
+	color: #3fb950;
 	font-family: "Noto Sans Mono", monospace;
 	transition: color 0.2s;
 }
